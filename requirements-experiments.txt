@@ -1,0 +1,7 @@
+-r requirements.txt
+torch
+torchvision
+ultralytics==8.4.7
+Pillow
+reportlab
+thop
